@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*-checkpoint.ipynb
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Results (keep CSVs and PNGs for now, can exclude later if too large)
+# results/
+
+# Temporary helper scripts
+create_and_run_notebook.py
+run_notebook.py
+
+# Documentation files (keeping the main notebook and results)
+START_HERE.md
+FILES_CREATED.txt
+QUICK_START_GUIDE.md
+IMPLEMENTATION_SUMMARY.md
+README_EXERCISE_1.md
+
