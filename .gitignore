@@ -31,3 +31,4 @@ QUICK_START_GUIDE.md
 IMPLEMENTATION_SUMMARY.md
 README_EXERCISE_1.md
 
+data/amazon/preprocessed_reviews_data.pickle

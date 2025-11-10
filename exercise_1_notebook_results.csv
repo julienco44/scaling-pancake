@@ -1,7 +1,0 @@
-Dataset,Classifier,Accuracy,Precision,Recall,F1-Score,Train Time (s),Best CV Score,Best Params
-Congressional Voting,KNN,0.9318181818181818,0.9415584415584416,0.9318181818181818,0.9323533609247896,0.6100931167602539,0.9310924369747899,"{'metric': 'euclidean', 'n_neighbors': 9, 'weights': 'uniform'}"
-Congressional Voting,Random Forest,0.9772727272727273,0.9784688995215312,0.9772727272727273,0.9773570361805656,49.16468405723572,0.9423529411764706,"{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}"
-Congressional Voting,Logistic Regression,0.9772727272727273,0.9784688995215312,0.9772727272727273,0.9773570361805656,0.5155291557312012,0.9594957983193279,"{'C': 10.0, 'max_iter': 1000, 'penalty': 'l2', 'solver': 'saga'}"
-Amazon Reviews,KNN,0.1,0.15436767299512397,0.1,0.09044419780490813,1.7803027629852295,0.08166666666666667,"{'metric': 'euclidean', 'n_neighbors': 3, 'weights': 'distance'}"
-Amazon Reviews,Random Forest,0.2733333333333333,0.3230952380952381,0.2733333333333333,0.26156865356865355,418.57294726371765,0.20833333333333334,"{'max_depth': 20, 'min_samples_leaf': 4, 'min_samples_split': 2, 'n_estimators': 200}"
-Amazon Reviews,Logistic Regression,0.4866666666666667,0.5007878787878788,0.4866666666666667,0.45985714285714285,361.7818412780762,0.16333333333333333,"{'C': 10.0, 'max_iter': 1000, 'penalty': 'l1', 'solver': 'saga'}"
